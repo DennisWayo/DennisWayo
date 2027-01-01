@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="t d">
+<title id="t">Quantum error correction on a surface code</title>
+<desc id="d">Errors appear on data qubits, the neighbouring checks light up, a decoder joins them in pairs or to the edge, and the correction clears the lattice.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1426"/><stop offset="1" stop-color="#0d1b2f"/></linearGradient></defs>
+<style>
+.z{fill:#1f6f8b;fill-opacity:.42}.x{fill:#5b4b9a;fill-opacity:.42}
+.q{fill:#dce7f5}
+.e,.g,.s,.m,.w{animation-duration:9s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;opacity:0}
+.e{fill:#ff5c5c;animation-name:e;transform-box:fill-box;transform-origin:center}
+.g{fill:#3ddc97;animation-name:g;transform-box:fill-box;transform-origin:center}
+.sz{fill:#35d0f2}.sx{fill:#b79bff}
+.s{animation-name:s}
+.m{fill:none;stroke:#ffd166;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation-name:m}
+.t{font:600 30px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#7f93ad;text-anchor:middle}
+.w{font:600 30px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}
+.w1{fill:#ff7b7b;animation-name:w1}.w2{fill:#5fdcf7;animation-name:w2}.w3{fill:#ffd166;animation-name:w3}.w4{fill:#3ddc97;animation-name:w4}
+@keyframes e{0%,7%{opacity:0;transform:scale(.2)}11%{opacity:1;transform:scale(1.25)}14%,64%{opacity:1;transform:scale(1)}69%,100%{opacity:0;transform:scale(1)}}
+@keyframes s{0%,24%{opacity:0}29%{opacity:1}33%{opacity:.72}37%,64%{opacity:.95}71%,100%{opacity:0}}
+@keyframes m{0%,42%{opacity:0;stroke-dashoffset:1}43%{opacity:1;stroke-dashoffset:1}56%,64%{opacity:1;stroke-dashoffset:0}71%,100%{opacity:0;stroke-dashoffset:0}}
+@keyframes g{0%,64%{opacity:0;transform:scale(.8)}69%{opacity:1;transform:scale(1.35)}76%,86%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.8)}}
+@keyframes w1{0%,6%{opacity:0}10%,22%{opacity:1}26%,100%{opacity:0}}
+@keyframes w2{0%,22%{opacity:0}26%,40%{opacity:1}44%,100%{opacity:0}}
+@keyframes w3{0%,40%{opacity:0}44%,61%{opacity:1}65%,100%{opacity:0}}
+@keyframes w4{0%,61%{opacity:0}66%,88%{opacity:1}95%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.e,.s,.m,.w3{animation:none;opacity:1;stroke-dashoffset:0}.g,.w1,.w2,.w4{animation:none}}
+</style>
+<rect width="960" height="320" rx="22" fill="url(#bg)"/>
+<rect class="z" x="65" y="43" width="62" height="62" rx="6"/>
+<rect class="x" x="129" y="43" width="62" height="62" rx="6"/>
+<rect class="z" x="193" y="43" width="62" height="62" rx="6"/>
+<rect class="x" x="257" y="43" width="62" height="62" rx="6"/>
+<rect class="z" x="321" y="43" width="62" height="62" rx="6"/>
+<rect class="x" x="385" y="43" width="62" height="62" rx="6"/>
+<rect class="z" x="449" y="43" width="62" height="62" rx="6"/>
+<rect class="x" x="513" y="43" width="62" height="62" rx="6"/>
+<rect class="z" x="577" y="43" width="62" height="62" rx="6"/>
+<rect class="x" x="641" y="43" width="62" height="62" rx="6"/>
+<rect class="z" x="705" y="43" width="62" height="62" rx="6"/>
+<rect class="x" x="769" y="43" width="62" height="62" rx="6"/>
+<rect class="z" x="833" y="43" width="62" height="62" rx="6"/>
+<rect class="x" x="65" y="107" width="62" height="62" rx="6"/>
+<rect class="z" x="129" y="107" width="62" height="62" rx="6"/>
+<rect class="x" x="193" y="107" width="62" height="62" rx="6"/>
+<rect class="z" x="257" y="107" width="62" height="62" rx="6"/>
+<rect class="x" x="321" y="107" width="62" height="62" rx="6"/>
+<rect class="z" x="385" y="107" width="62" height="62" rx="6"/>
+<rect class="x" x="449" y="107" width="62" height="62" rx="6"/>
+<rect class="z" x="513" y="107" width="62" height="62" rx="6"/>
+<rect class="x" x="577" y="107" width="62" height="62" rx="6"/>
+<rect class="z" x="641" y="107" width="62" height="62" rx="6"/>
+<rect class="x" x="705" y="107" width="62" height="62" rx="6"/>
+<rect class="z" x="769" y="107" width="62" height="62" rx="6"/>
+<rect class="x" x="833" y="107" width="62" height="62" rx="6"/>
+<rect class="z" x="65" y="171" width="62" height="62" rx="6"/>
+<rect class="x" x="129" y="171" width="62" height="62" rx="6"/>
+<rect class="z" x="193" y="171" width="62" height="62" rx="6"/>
+<rect class="x" x="257" y="171" width="62" height="62" rx="6"/>
+<rect class="z" x="321" y="171" width="62" height="62" rx="6"/>
+<rect class="x" x="385" y="171" width="62" height="62" rx="6"/>
+<rect class="z" x="449" y="171" width="62" height="62" rx="6"/>
+<rect class="x" x="513" y="171" width="62" height="62" rx="6"/>
+<rect class="z" x="577" y="171" width="62" height="62" rx="6"/>
+<rect class="x" x="641" y="171" width="62" height="62" rx="6"/>
+<rect class="z" x="705" y="171" width="62" height="62" rx="6"/>
+<rect class="x" x="769" y="171" width="62" height="62" rx="6"/>
+<rect class="z" x="833" y="171" width="62" height="62" rx="6"/>
+<path class="x" d="M64 42a32.0 25.6 0 0 1 64 0z"/>
+<path class="x" d="M192 42a32.0 25.6 0 0 1 64 0z"/>
+<path class="x" d="M320 42a32.0 25.6 0 0 1 64 0z"/>
+<path class="x" d="M448 42a32.0 25.6 0 0 1 64 0z"/>
+<path class="x" d="M576 42a32.0 25.6 0 0 1 64 0z"/>
+<path class="x" d="M704 42a32.0 25.6 0 0 1 64 0z"/>
+<path class="x" d="M832 42a32.0 25.6 0 0 1 64 0z"/>
+<path class="x" d="M64 234a32.0 25.6 0 0 0 64 0z"/>
+<path class="x" d="M192 234a32.0 25.6 0 0 0 64 0z"/>
+<path class="x" d="M320 234a32.0 25.6 0 0 0 64 0z"/>
+<path class="x" d="M448 234a32.0 25.6 0 0 0 64 0z"/>
+<path class="x" d="M576 234a32.0 25.6 0 0 0 64 0z"/>
+<path class="x" d="M704 234a32.0 25.6 0 0 0 64 0z"/>
+<path class="x" d="M832 234a32.0 25.6 0 0 0 64 0z"/>
+<path class="z" d="M64 106a25.6 32.0 0 0 0 0 64z"/>
+<path class="z" d="M896 106a25.6 32.0 0 0 1 0 64z"/>
+<rect class="s sz" x="129" y="107" width="62" height="62" rx="6" style="animation-delay:0.00s"/>
+<rect class="s sz" x="321" y="43" width="62" height="62" rx="6" style="animation-delay:0.00s"/>
+<rect class="s sx" x="513" y="43" width="62" height="62" rx="6" style="animation-delay:0.12s"/>
+<rect class="s sx" x="513" y="171" width="62" height="62" rx="6" style="animation-delay:0.12s"/>
+<rect class="s sz" x="705" y="171" width="62" height="62" rx="6" style="animation-delay:0.24s"/>
+<rect class="s sz" x="769" y="107" width="62" height="62" rx="6" style="animation-delay:0.36s"/>
+<rect class="s sz" x="833" y="43" width="62" height="62" rx="6" style="animation-delay:0.36s"/>
+<circle class="q" cx="64" cy="42" r="7"/>
+<circle class="q" cx="128" cy="42" r="7"/>
+<circle class="q" cx="192" cy="42" r="7"/>
+<circle class="q" cx="256" cy="42" r="7"/>
+<circle class="q" cx="320" cy="42" r="7"/>
+<circle class="q" cx="384" cy="42" r="7"/>
+<circle class="q" cx="448" cy="42" r="7"/>
+<circle class="q" cx="512" cy="42" r="7"/>
+<circle class="q" cx="576" cy="42" r="7"/>
+<circle class="q" cx="640" cy="42" r="7"/>
+<circle class="q" cx="704" cy="42" r="7"/>
+<circle class="q" cx="768" cy="42" r="7"/>
+<circle class="q" cx="832" cy="42" r="7"/>
+<circle class="q" cx="896" cy="42" r="7"/>
+<circle class="q" cx="64" cy="106" r="7"/>
+<circle class="q" cx="128" cy="106" r="7"/>
+<circle class="q" cx="192" cy="106" r="7"/>
+<circle class="q" cx="256" cy="106" r="7"/>
+<circle class="q" cx="320" cy="106" r="7"/>
+<circle class="q" cx="384" cy="106" r="7"/>
+<circle class="q" cx="448" cy="106" r="7"/>
+<circle class="q" cx="512" cy="106" r="7"/>
+<circle class="q" cx="576" cy="106" r="7"/>
+<circle class="q" cx="640" cy="106" r="7"/>
+<circle class="q" cx="704" cy="106" r="7"/>
+<circle class="q" cx="768" cy="106" r="7"/>
+<circle class="q" cx="832" cy="106" r="7"/>
+<circle class="q" cx="896" cy="106" r="7"/>
+<circle class="q" cx="64" cy="170" r="7"/>
+<circle class="q" cx="128" cy="170" r="7"/>
+<circle class="q" cx="192" cy="170" r="7"/>
+<circle class="q" cx="256" cy="170" r="7"/>
+<circle class="q" cx="320" cy="170" r="7"/>
+<circle class="q" cx="384" cy="170" r="7"/>
+<circle class="q" cx="448" cy="170" r="7"/>
+<circle class="q" cx="512" cy="170" r="7"/>
+<circle class="q" cx="576" cy="170" r="7"/>
+<circle class="q" cx="640" cy="170" r="7"/>
+<circle class="q" cx="704" cy="170" r="7"/>
+<circle class="q" cx="768" cy="170" r="7"/>
+<circle class="q" cx="832" cy="170" r="7"/>
+<circle class="q" cx="896" cy="170" r="7"/>
+<circle class="q" cx="64" cy="234" r="7"/>
+<circle class="q" cx="128" cy="234" r="7"/>
+<circle class="q" cx="192" cy="234" r="7"/>
+<circle class="q" cx="256" cy="234" r="7"/>
+<circle class="q" cx="320" cy="234" r="7"/>
+<circle class="q" cx="384" cy="234" r="7"/>
+<circle class="q" cx="448" cy="234" r="7"/>
+<circle class="q" cx="512" cy="234" r="7"/>
+<circle class="q" cx="576" cy="234" r="7"/>
+<circle class="q" cx="640" cy="234" r="7"/>
+<circle class="q" cx="704" cy="234" r="7"/>
+<circle class="q" cx="768" cy="234" r="7"/>
+<circle class="q" cx="832" cy="234" r="7"/>
+<circle class="q" cx="896" cy="234" r="7"/>
+<path class="m" pathLength="1" d="M160 138L192 106L224 74L256 106L288 138L320 106L352 74" style="animation-delay:0.00s"/>
+<circle class="e" cx="192" cy="106" r="15" style="animation-delay:0.00s"/><circle class="g" cx="192" cy="106" r="15" style="animation-delay:0.00s"/>
+<circle class="e" cx="256" cy="106" r="15" style="animation-delay:0.00s"/><circle class="g" cx="256" cy="106" r="15" style="animation-delay:0.00s"/>
+<circle class="e" cx="320" cy="106" r="15" style="animation-delay:0.00s"/><circle class="g" cx="320" cy="106" r="15" style="animation-delay:0.00s"/>
+<path class="m" pathLength="1" d="M544 74L512 106L480 138L512 170L544 202" style="animation-delay:0.12s"/>
+<circle class="e" cx="512" cy="106" r="15" style="animation-delay:0.12s"/><circle class="g" cx="512" cy="106" r="15" style="animation-delay:0.12s"/>
+<circle class="e" cx="512" cy="170" r="15" style="animation-delay:0.12s"/><circle class="g" cx="512" cy="170" r="15" style="animation-delay:0.12s"/>
+<path class="m" pathLength="1" d="M736 202L704 234L704 234" style="animation-delay:0.24s"/>
+<circle class="e" cx="704" cy="234" r="15" style="animation-delay:0.24s"/><circle class="g" cx="704" cy="234" r="15" style="animation-delay:0.24s"/>
+<path class="m" pathLength="1" d="M800 138L832 106L864 74" style="animation-delay:0.36s"/>
+<circle class="e" cx="832" cy="106" r="15" style="animation-delay:0.36s"/><circle class="g" cx="832" cy="106" r="15" style="animation-delay:0.36s"/>
+<text class="t" x="120" y="299">Errors</text><text class="w w1" x="120" y="299">Errors</text>
+<text class="t" x="350" y="299">Checks</text><text class="w w2" x="350" y="299">Checks</text>
+<text class="t" x="590" y="299">Decoder</text><text class="w w3" x="590" y="299">Decoder</text>
+<text class="t" x="825" y="299">Corrected</text><text class="w w4" x="825" y="299">Corrected</text>
+</svg>
