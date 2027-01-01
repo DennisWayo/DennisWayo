@@ -17,7 +17,7 @@
 
 <img align="right" src="./assets/qec-syndrome.svg" width="44%" alt="Animated quantum error correction syndrome lattice" />
 
-Dr Dennis Wayo is a computational scientist who builds and tests research software. His main work is in quantum error correction and photonic quantum computing, and he uses the same modelling and machine learning methods in hydrogen and subsurface energy research. He founded Gottesman Software, where he leads the development of **LiDMaS+**, **SchroSIM** and **Photon-QDrivers**.
+Dr Dennis Wayo builds open-source tools for quantum research. He founded Gottesman Software, where he leads **LiDMaS+**, which compares error correction decoders on the same data, **SchroSIM**, which simulates photonic quantum circuits, and **Photon-QDrivers**, which connects photonic workloads to hardware. He has also contributed code to Qiskit, PennyLane and Qibolab.
 
 <br clear="right" />
 
