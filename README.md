@@ -17,11 +17,7 @@
 
 <img align="right" src="./assets/qec-syndrome.svg" width="44%" alt="Animated quantum error correction syndrome lattice" />
 
-I am a quantum error correction and quantum software researcher building infrastructure for fault-tolerant, photonic, and hybrid quantum architectures. My work focuses on decoder benchmarking, architecture-level simulation, reproducible scientific computing, and hardware-to-decoder workflows.
-
-I am currently developing **LiDMaS+**, a C++/Rust logical-decoder benchmarking engine for replay-driven QEC studies, decoder comparability, syndrome diagnostics, and reproducible threshold-style workflows. I also build **SchroSIM**, a hardware-agnostic photonic quantum simulator for continuous-variable circuits, Gaussian/non-Gaussian simulation paths, and GKP-oriented architecture studies.
-
-**Focus:** quantum error correction, decoder benchmarking, photonic/CV simulation, GKP–Surface codes, tensor-network methods, scientific computing, and compiler-aware quantum architecture modeling
+Dr Dennis Wayo is a computational scientist who builds and tests research software. His main work is in quantum error correction and photonic quantum computing, and he uses the same modelling and machine learning methods in hydrogen and subsurface energy research. He founded Gottesman Software, where he leads the development of **LiDMaS+**, **SchroSIM** and **Photon-QDrivers**.
 
 <br clear="right" />
 
@@ -31,7 +27,7 @@ I am currently developing **LiDMaS+**, a C++/Rust logical-decoder benchmarking e
   
 - **Mentor:** IBM Quantum — QAMP & QGSS
 - **Active in:** PennyLane, Qiskit, Mitiq, Qibolab, and Unitary Foundation initiatives
-- **Founder & PI:** Gottesman Software
+- **Founder and lead developer:** Gottesman Software
 - **Reach me:** dwayo3@gatech.edu
 
 <img src="https://komarev.com/ghpvc/?username=DennisWayo&label=Profile%20Views&color=0e75b6&style=flat" alt="DennisWayo profile views" />
