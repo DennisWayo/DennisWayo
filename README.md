@@ -15,7 +15,7 @@
   </a>
 </p>
 
-<img align="right" src="./assets/qec-syndrome.svg" width="44%" alt="Animated quantum error correction syndrome lattice" />
+<img align="right" src="./assets/qec-surface-code.svg" width="44%" alt="Animation of quantum error correction on a surface code: errors, checks, decoder, corrected" />
 
 Dr Dennis Wayo builds open-source tools for quantum research. He founded Gottesman Software, where he leads **LiDMaS+**, which compares error correction decoders on the same data, **SchroSIM**, which simulates photonic quantum circuits, and **Photon-QDrivers**, which connects photonic workloads to hardware. He has also contributed code to Qiskit, PennyLane and Qibolab.
 
